@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sentinel-api-config
+  namespace: sentinel
+data:
+  ALDS_WAZUH_ALERTS_PATH: /tmp/alerts.json
